@@ -1,0 +1,12 @@
+Unofficial, AI-assisted NeoForge adaptation of Jukebox Looping.
+Original copyright (c) 2025 Pneumono_, MIT. Exact upstream notice included.
+Original release: https://modrinth.com/mod/jukebox_looping/version/NWpQhsvb
+Named source independently matched: https://github.com/PneumonoIsNotAvailable/JukeboxLooping/tree/bce2ff4a7a9341601dff23d4e1dba74e25fc0d66
+Only native song-end handling changes. Underlying block entities (including
+hoppers and barrels) keep ordinary no-loop semantics by default. Existing
+manual ejection, disc items, jukebox block registrations, and native events are
+unchanged. Datapack block tags jukebox_looping:force_loop and
+jukebox_looping:block_loop override the default; force_loop takes precedence.
+An explicit forced override can keep a hopper from extracting the disc.
+The original icon, translations, Fabric runtime and optional integrations
+are not bundled. There are no new packets, sounds or runtime dependencies.
